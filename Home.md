@@ -1,1 +1,1 @@
-Welcome to the MacC-Team5-COMBINE wiki!
+# 🚜 콤바인 팀의 Wiki입니다!
