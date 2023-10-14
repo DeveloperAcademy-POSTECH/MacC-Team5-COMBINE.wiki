@@ -1,3 +1,16 @@
+## 🤓 Issue 가이드
+### Issue 템플릿
+|이슈 템플릿|
+|:------:|
+|<img width="923" alt="스크린샷 2023-10-14 오후 5 02 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0d924303-59d6-453d-8d09-6f060db8ea3b">|
+<br/>
+
+### 좋은 Issue 의 조건
+1. 비개발파트인 PM이나 디자이너가 보아도 개발자가 지금, 어디서, 무엇을 하는지 알 수 있도록 ID를 함께 넣어주자!
+2. 다짜고짜 코드 작성부터 하기 전, 해당 기능을 구현하기 위해 나는 어떠한 순서로 접근할 것인지 **step by step**을 생각한 후 To-Do에 해당 내용을 넣어 주자
+
+<br/>
+
 ## 💌 Commit message 가이드
 ### 커밋 유형
 |커밋 타입|기능|사용 예시|
@@ -18,18 +31,6 @@
 
 <br/> 
 
-## 🤓 Issue 가이드
-### Issue 템플릿
-|이슈 템플릿|
-|:------:|
-|<img width="923" alt="스크린샷 2023-10-14 오후 5 02 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0d924303-59d6-453d-8d09-6f060db8ea3b">|
-<br/>
-
-### 좋은 Issue 의 조건
-1. 비개발파트인 PM이나 디자이너가 보아도 개발자가 지금, 어디서, 무엇을 하는지 알 수 있도록 ID를 함께 넣어주자!
-2. 다짜고짜 코드 작성부터 하기 전, 해당 기능을 구현하기 위해 나는 어떠한 순서로 접근할 것인지 **step by step**을 생각한 후 To-Do에 해당 내용을 넣어 주자
-
-<br/>
 
 ## ⚙️ Pull Request 가이드
 ### PR 템플릿 
