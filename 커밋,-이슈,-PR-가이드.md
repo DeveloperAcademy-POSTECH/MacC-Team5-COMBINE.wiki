@@ -20,6 +20,10 @@
 
 ## 🤓 Issue 가이드
 ### Issue 템플릿
+|이슈 템플릿|
+|:------:|
+|<img width="923" alt="스크린샷 2023-10-14 오후 5 02 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0d924303-59d6-453d-8d09-6f060db8ea3b">|
+<br/>
 
 ### 좋은 Issue 의 조건
 1. 비개발파트인 PM이나 디자이너가 보아도 개발자가 지금, 어디서, 무엇을 하는지 알 수 있도록 ID를 함께 넣어주자!
@@ -29,6 +33,11 @@
 
 ## ⚙️ Pull Request 가이드
 ### PR 템플릿 
+|PR 템플릿|
+|:------:|
+|<img width="936" alt="스크린샷 2023-10-14 오후 5 04 27" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/0132d3c9-2df1-4f2c-90cc-d31fa8b0c9c2">|
+<br/>
+
 
 ### 좋은 PR의 조건
 1. 커밋이 예상보다 많아진다면 중간에 한 번 끊어서 보내기
