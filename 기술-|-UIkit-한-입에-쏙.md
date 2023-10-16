@@ -6,9 +6,16 @@
 
 ## ♻️ ViewController 의 Life Cycle
 <img width="550" alt="스크린샷 2023-10-16 오전 11 16 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/a5f5f776-209f-4032-b113-b6ef44f64f6e"><br/>
-<img width="550" alt="스크린샷 2023-10-16 오후 1 10 04" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/df3e519d-53c2-4caa-855b-15131c1d932b"><br/>
+
+- viewDidLoad: 뷰가 생성되었을 때 한 번만 호출됨. 뷰가 메모리 상에 올라왔을 때 호출됨
+- viewWillAppear: 뷰가 화면에 나타날 때마다 계속 호출됨
+- viewIsAppearing: Notifies the view controller that the system is adding the view controller’s view to a view hierarchy.
+- viewDidAppear: 뷰가 스크린에 보여진 후에 호풀됨
+- viewWillDisappear:스크린서 뷰가 사라지기 전에 호출
+- viewDidDisappear: 실제 스크린에 뷰가 사라진 후에 호출됨
 
 참고자료: https://developer.apple.com/documentation/uikit/uiviewcontroller
+
 <br/>
 
 ## 🦴 코드로 UI 구성: 기본 뼈대
