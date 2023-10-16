@@ -4,8 +4,9 @@
 
 <br/>
 
-## ♻️ View의 Life Cycle
-<img width="534" alt="스크린샷 2023-10-16 오전 11 16 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/a5f5f776-209f-4032-b113-b6ef44f64f6e"><br/>
+## ♻️ ViewController 의 Life Cycle
+<img width="550" alt="스크린샷 2023-10-16 오전 11 16 25" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/a5f5f776-209f-4032-b113-b6ef44f64f6e"><br/>
+<img width="550" alt="스크린샷 2023-10-16 오후 1 10 04" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/df3e519d-53c2-4caa-855b-15131c1d932b"><br/>
 
 참고자료: https://developer.apple.com/documentation/uikit/uiviewcontroller
 <br/>
