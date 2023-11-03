@@ -15,7 +15,7 @@ extension NSObject {
 <br/>
 
 # 📋 보이스오버에서 읽어 주는 UIAccessibility 순서 
-Label -> Value -> Traits -> Hint
+```Label -> Value -> Traits -> Hint```
 
 <br/>
 
