@@ -34,13 +34,13 @@ view.accessibilityElements = elements as [Any]
 
 ## accessibilityLabel
 VoiceOver 모드에서 어떻게 읽어주어야 할 지 설정해 주는 이름을 붙여주는 작명가 역할입니다. 예를 들어 코딩동에서 홈 버튼 사용한 `books.vertical` 의 경우 SF symbol 그 자체의 이름은 `book.vertical`로 읽히지만, `내 책장`으로 읽히도록 라벨링하였습니다.
-[애플 공식 가이드 라인](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html#//apple_ref/doc/uid/TP40008785-CH102-SW6)에 따르면 좋은 Label 의 조건에는 다음과 같은 5가지가 있다고 합니다.
+[애플 공식 가이드 라인](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html#//apple_ref/doc/uid/TP40008785-CH102-SW6)에 따르면 좋은 Label 의 조건에는 다음과 같은 5가지가 있다고 합니다. <br/>
 1. 매우 **간결**하게 요소를 설명하라: `하나의 단어`로 구성하는 게 좋습니다.
 2. 타입을 포함하지 말라!
     - trait에서 이미 해당 요소에 대한 속성, 이를 테면 버튼, 머릿말이라든지에 대한 설명을 포함하고 있기 대문에 중복을 피하기 위해서라고 합니다. 예를 들어 "더하기 버튼" 이라고 이름을 지으면 보이스오버 모드에서 항상 '더하기 버튼(Label) 버튼(Trait)'로 읽히기 때문에 피하는 게 좋습니다.
-    - 대문자로 시작하라: 영문일 경우, 보이스 오버가 더 적절하게 읽을 수 있어서라고 합니다.
-    - 마지막을 마침표로 끝내지 말라: Label은 문장이 아니기 때문에 마침표로 끝내지 않는 게 좋습니다.
-    - 현지화하라: 보이스오버는 사용자가 내부 설정한 언어에 따라 읽어주기 때문에 현지화하도록 합시다.
+3. 대문자로 시작하라: 영문일 경우, 보이스 오버가 더 적절하게 읽을 수 있어서라고 합니다.
+4. 마지막을 마침표로 끝내지 말라: Label은 문장이 아니기 때문에 마침표로 끝내지 않는 게 좋습니다.
+5. 현지화하라: 보이스오버는 사용자가 내부 설정한 언어에 따라 읽어주기 때문에 현지화하도록 합시다.
 
 <br/>
 
