@@ -67,6 +67,10 @@ Label -> Value -> Traits -> Hint
 
 
 
+# UIAccessibility Notification
+
+# UIAccessibilityCustomAction
+
 
 # 참고 문서
 - 애플 공식문서: https://developer.apple.com/documentation/objectivec/nsobject/uiaccessibility
