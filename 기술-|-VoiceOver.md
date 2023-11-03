@@ -44,16 +44,38 @@ accessibilityLabel은 VoiceOver 모드에서 어떻게 읽어주어야 할 지 �
 4. 마지막을 마침표로 끝내지 말라: Label은 문장이 아니기 때문에 마침표로 끝내지 않는 게 좋습니다.
 5. 현지화하라: 보이스오버는 사용자가 내부 설정한 언어에 따라 읽어주기 때문에 현지화하도록 합시다.
 
-
 <br/>
 
 ## accessibilityValue
 accessibilityLabel이 작명가의 역할이라면 accessibilityValue는 명명한 사람의 세부 특징을 묘사할 때 사용합니다.
-이를 테면, `UISlider`에서 해당 요소를 표기할 때는 `accessibilityLabel` 을 통해 `슬라이더`라고 이름 붙이겠지만, 그 세부값을 표기할 때는 `accessibilityValue`를 통해`60%` 라고 표시할 수 있습니다. accessibilityValue 는 항상 사용하는 게 아니라 세부 특징 묘사가 필요한 경우, 이를 테면 UISlider에서 값을 표기하거나 TextField 안에 있는 text를 표시할 때 사용합니다.
+이를 테면, `UISlider`에서 해당 요소를 표기할 때는 `accessibilityLabel` 을 통해 `슬라이더`라고 이름 붙이겠지만, 그 세부값을 표기할 때는 **accessibilityValue**를 통해 **60%** 라고 표시할 수 있습니다. 
+accessibilityValue 는 항상 사용하는 게 아니라 **세부 특징 묘사**가 필요한 경우, 이를 테면 `UISlider`에서 값을 표기하거나 `TextField` 안에 있는 text를 표시할 때 사용합니다. 
+
+<br/>
 
 
 ## accessibilityTraits
+해당 요소의 특징을 설명합니다.
+다음은 accessibilityTraits 에서 사용할 수 있는 특성들입니다.
 
+```
+Button
+Link
+Search Field
+Keyboard Key
+Static Text
+Image
+Plays Sound
+Selected
+Summary Element
+Updates Frequently
+Not Enabled
+None
+```
+
+
+
+<br/>
 
 ## accessibilityHint
 
