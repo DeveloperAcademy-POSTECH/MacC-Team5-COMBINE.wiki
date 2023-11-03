@@ -1,1 +1,0 @@
-copyright 2023. 콤바인 all rights reserved.
