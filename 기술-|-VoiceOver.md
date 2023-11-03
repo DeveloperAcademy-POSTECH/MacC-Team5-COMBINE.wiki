@@ -50,8 +50,8 @@ accessibilityLabel은 VoiceOver 모드에서 어떻게 읽어주어야 할 지 �
 
 ## accessibilityValue
 accessibilityLabel이 작명가의 역할이라면 accessibilityValue는 명명한 사물의 **세부적인 특징을 묘사** 사용합니다.
-이를 테면, `UISlider`에서 해당 요소를 표기할 때는 `accessibilityLabel` 을 통해 `슬라이더`라고 이름 붙이겠지만, 그 세부값을 표기할 때는 **accessibilityValue**를 통해 **60%** 라고 표시할 수 있습니다. 
-accessibilityValue 는 항상 사용하는 게 아니라 **세부 특징 묘사**가 필요한 경우, 이를 테면 `UISlider`에서 값을 표기하거나 `TextField` 안에 있는 text를 표시할 때 사용합니다. 
+이를 테면, `UISlider`에서 해당 요소를 표기할 때는 **accessibilityLabel** 을 통해 **슬라이더**라고 이름 붙이겠지만, 그 세부값을 표기할 때는 **accessibilityValue**를 통해 **60%** 라고 표시할 수 있습니다. 
+accessibilityValue 는 항상 사용하는 게 아니라 **세부 특징 묘사**가 필요한 경우, 이를 테면 `UISlider`에서 **값**을 표기하거나 `TextField` 안에 있는 **text**를 표시할 때 사용합니다. 
 
 <br/>
 
@@ -109,7 +109,7 @@ None
 
 <br/>
 
-# UIAccessibility 순서 
+# 보이스오버에서 읽어 주는 UIAccessibility 순서 
 Label -> Value -> Traits -> Hint
 
 <br/>
