@@ -14,6 +14,11 @@ extension NSObject {
 
 <br/>
 
+# 보이스오버에서 읽어 주는 UIAccessibility 순서 
+Label -> Value -> Traits -> Hint
+
+<br/>
+
 # UIAccessibility 기본 요소
 <br/>
 
@@ -109,10 +114,6 @@ None
 
 <br/>
 
-# 보이스오버에서 읽어 주는 UIAccessibility 순서 
-Label -> Value -> Traits -> Hint
-
-<br/>
 
 # UIAccessibilityCustomAction
 업데이트 예정
