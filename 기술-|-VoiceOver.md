@@ -114,13 +114,15 @@ Label -> Value -> Traits -> Hint
 
 <br/>
 
-# UIAccessibility Notification
-업데이트 예정
-<br/>
-
 # UIAccessibilityCustomAction
 업데이트 예정
 <br/>
+
+# UIAccessibilityNotification
+
+<br/>
+
+
 
 # VoiceOver Inspector 사용 방법
 
@@ -129,8 +131,8 @@ Label -> Value -> Traits -> Hint
 |:--:|:--:|
 |<img width="600" alt="스크린샷 2023-11-03 오전 11 47 41" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/065118c6-e7f6-4f68-9377-a091bafc03ac"> | <img width="600" alt="스크린샷 2023-11-03 오전 11 51 44" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/aed78ac7-dd4f-4cca-bd8e-7cdd21f3f2d6"> |
 
-
+<br/>
 
 # 참고 문서
-- 애플 공식문서: https://developer.apple.com/documentation/objectivec/nsobject/uiaccessibility
-- Accessibility Programming Guide for iOS: https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html#//apple_ref/doc/uid/TP40008785-CH102-SW6
+- [애플 공식문서](https://developer.apple.com/documentation/objectivec/nsobject/uiaccessibility)
+- [Accessibility Programming Guide for iOS](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html#//apple_ref/doc/uid/TP40008785-CH102-SW6)
