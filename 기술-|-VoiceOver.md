@@ -44,7 +44,7 @@ accessibilityLabel은 VoiceOver 모드에서 어떻게 읽어주어야 할 지 �
 [애플 공식 가이드 라인](https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/iPhoneAccessibility/Making_Application_Accessible/Making_Application_Accessible.html#//apple_ref/doc/uid/TP40008785-CH102-SW6)에 따르면 좋은 Label 의 조건에는 다음과 같은 5가지가 있다고 합니다. 
 
 1. 매우 **간결**하게 요소를 설명하라: `하나의 단어`로 구성하는 게 좋습니다.
-2. 타입을 포함하지 말라!
+2. 타입을 포함하지 말아라!
     - Trait에서 이미 해당 요소에 대한 속성, 이를 테면 버튼, 머릿말이라든지에 대한 설명을 포함하고 있기 대문에 중복을 피하기 위해서라고 합니다. 
     - 예를 들어 "더하기 버튼" 이라고 이름을 지으면 보이스오버 모드에서 항상 '더하기 버튼(Label) 버튼(Trait)'로 읽히기 때문에 피하는 게 좋습니다.
 3. 대문자로 시작하라: 영문일 경우, 보이스 오버가 더 적절하게 읽을 수 있어서라고 합니다.
