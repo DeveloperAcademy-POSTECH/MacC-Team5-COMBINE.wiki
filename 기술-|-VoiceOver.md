@@ -17,7 +17,8 @@ extension NSObject {
 <br/>
 
 ## accessibilityElement
-해당 화면에서 접근성앱에서 구현시 보통 VoiceOver 모드에서 요소의 `순서`를 지정해 줄 때 사용합니다.
+보이스오버 모드에서 읽어 주어야 할 component들을 지정합니다. 
+일반적으로 Array에 담아 사용하며, 배열에 담긴 `순서` 대로 VoiceOver 모드에서 읽어줍니다. 
 
 **[코딩동에서의 예시]**
 ``` swift
