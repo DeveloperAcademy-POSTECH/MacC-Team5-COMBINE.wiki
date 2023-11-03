@@ -127,7 +127,7 @@ Label -> Value -> Traits -> Hint
 
 |STEP1|STEP2|
 |:--:|:--:|
-|<img width="500" alt="스크린샷 2023-11-03 오전 11 47 41" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/065118c6-e7f6-4f68-9377-a091bafc03ac"> | <img width="500" alt="스크린샷 2023-11-03 오전 11 51 44" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/aed78ac7-dd4f-4cca-bd8e-7cdd21f3f2d6"> |
+|<img width="600" alt="스크린샷 2023-11-03 오전 11 47 41" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/065118c6-e7f6-4f68-9377-a091bafc03ac"> | <img width="600" alt="스크린샷 2023-11-03 오전 11 51 44" src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team5-COMBINE/assets/84610593/aed78ac7-dd4f-4cca-bd8e-7cdd21f3f2d6"> |
 
 
 
