@@ -10,7 +10,7 @@
 - `viewDidLoad`: 뷰가 생성되었을 때 **한 번만** 호출됨. 뷰가 메모리 상에 올라왔을 때 호출됨
 - `viewWillAppear`: 뷰가 화면에 나타날 때마다 **계속 호출됨**
 - `viewIsAppearing`(wwdc23에서 추가): Notifies the view controller that the system is adding the view controller’s view to a view hierarchy.
-- `viewDidAppear`: 뷰가 스크린에 보여진 후에 호풀됨
+- `viewDidAppear`: 뷰가 스크린에 보여진 후에 호출
 - `viewWillDisappear`:스크린서 뷰가 사라지기 전에 호출
 - `viewDidDisappear`: 실제 스크린에 뷰가 사라진 후에 호출됨
 
